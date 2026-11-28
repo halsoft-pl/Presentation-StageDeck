@@ -1,0 +1,41 @@
+END USER LICENSE AGREEMENT (EULA)
+Software: Presentation StageDeck (Presentation Dashboard and Presentation Player)
+
+Please read the terms of this End User License Agreement ("Agreement") carefully before installing, activating, or running the Software. By installing the Software, starting the trial version, entering a license key, or using the Software, you agree to be bound by all terms of this Agreement.
+
+§ 1. Definitions and Parties
+1. Licensor: Łukasz Halikowski (halsoft.pl), with its registered address at Michałkowice 10, 48-140 Branice, Poland, e-mail: kontakt@halsoft.pl.
+2. Licensee: any natural person, legal entity, or organizational unit without legal personality that installs the Software in trial mode or acquires a valid license key for the Software.
+3. Software: the computer applications "Presentation Dashboard" and "Presentation Player" (the Presentation StageDeck system) designed for Microsoft Windows, together with accompanying documentation and updates provided by the Licensor.
+
+§ 2. Grant and Scope of License
+1. Upon payment of the applicable license fee and issuance of a full activation key, the Licensor grants the Licensee a non-exclusive, non-transferable, and non-assignable license to use the Software within the Licensee's own business, statutory, or educational activities (including managing conferences, trainings, ceremonies, and live events organized by the Licensee).
+2. A full license is granted for an indefinite period (unless otherwise specified in an individual order or invoice) and covers the version of the Software current on the date of purchase, together with bug-fix updates within the same major version.
+3. If the Licensee activates the free 24-hour trial version (Trial), the Licensor grants the Licensee a one-time, temporary license solely for the purpose of evaluating the Software prior to purchasing a full license. The trial version expires automatically 24 hours after initial activation on a given device and requires an active internet connection during operation.
+
+§ 3. Seat Limit and Hardware Activation
+1. One full license key entitles the Licensee to simultaneously activate and use the Software on up to 3 (three) computers/workstations owned or controlled by the Licensee.
+2. Activation of a full license requires a one-time connection to the Licensor's activation server (api.halsoft.pl) in order to generate a cryptographic certificate bound to the hardware identifier (HWID) of the given computer. Once activated, the full version of the Software operates completely offline.
+3. The Licensee may independently release an assigned workstation directly from the application (while connected to the internet) in order to transfer the license to another computer within the 3-device limit.
+
+§ 4. License Restrictions
+The Licensee shall not:
+a) share, resell, rent, lease, lend, or sublicense the license key or the Software to third parties;
+b) decompile, disassemble, reverse engineer, or modify the executable files of the Software;
+c) bypass, remove, or forge license verification mechanisms, cryptographic signatures, trial limitations, or seat limits;
+d) remove copyright notices or the Licensee's name displayed within the Software interface.
+
+§ 5. Technical Requirements and Third-Party Components
+1. Proper operation of the Software requires Windows 10 or Windows 11 (64-bit) and the Microsoft Edge WebView2 Runtime.
+2. Playback and preview of PowerPoint files (.ppt, .pptx) rely on the COM interface of a locally installed Microsoft PowerPoint application, which is not part of the Software and requires a separate license from Microsoft.
+3. The Software incorporates third-party open-source components, the list and license terms of which are set out in the THIRD-PARTY-NOTICES.TXT file distributed with the Software. Such components are governed by their respective license terms, and nothing in this Agreement limits your rights under those licenses.
+
+§ 6. Disclaimer of Warranties and Live Event Operation
+1. The Software is provided "AS-IS". While the Licensor exercises due care to ensure stability, the Licensor does not warrant uninterrupted or error-free operation across every hardware and network configuration.
+2. Due to the nature of live event production (conferences, galas, stage sessions), the Licensee is required to conduct a technical rehearsal of all multimedia files on the target hardware and network prior to the event. Using the 24-hour trial version for commercial live events is strictly at the Licensee's own risk.
+3. To the fullest extent permitted by applicable Polish law, the Licensor shall not be liable for any indirect damages, lost profits, data loss, or event disruptions resulting from failures of computer hardware, the Windows operating system, Microsoft PowerPoint, LAN/Wi-Fi network infrastructure, projectors, or operator error.
+4. Any aggregate liability of the Licensor on any legal grounds whatsoever shall be limited strictly to the license fee actually paid by the Licensee for the respective license key (and is completely excluded in the case of the free trial version).
+
+§ 7. Final Provisions
+1. In the event of a material breach of this Agreement (in particular sharing a license key with third parties or attempting to circumvent copy-protection mechanisms), the Licensor reserves the right to revoke and block the license key with immediate effect.
+2. Any matters not governed by this Agreement shall be subject to the laws of Poland, in particular the Act on Copyright and Related Rights and the Polish Civil Code.

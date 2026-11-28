@@ -1,0 +1,41 @@
+UMOWA LICENCYJNA UŻYTKOWNIKA KOŃCOWEGO (EULA)
+Oprogramowanie: Presentation StageDeck (Presentation Dashboard oraz Presentation Player)
+
+Przed zainstalowaniem, aktywacją lub uruchomieniem Oprogramowania należy uważnie zapoznać się z postanowieniami niniejszej Umowy Licencyjnej („Umowa”). Instalacja, uruchomienie wersji testowej, wpisanie klucza licencyjnego lub korzystanie z Oprogramowania oznacza akceptację wszystkich warunków niniejszej Umowy.
+
+§ 1. Definicje i strony Umowy
+1. Licencjodawca: Łukasz Halikowski (halsoft.pl), z siedzibą pod adresem: Michałkowice 10, 48-140 Branice, e-mail: kontakt@halsoft.pl.
+2. Licencjobiorca: osoba fizyczna, osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej, która zainstalowała Oprogramowanie w wersji testowej lub nabyła legalny klucz licencyjny do Oprogramowania.
+3. Oprogramowanie: aplikacje komputerowe „Presentation Dashboard” oraz „Presentation Player” (system Presentation StageDeck) przeznaczone dla systemu Microsoft Windows, wraz z dokumentacją oraz aktualizacjami udostępnionymi przez Licencjodawcę.
+
+§ 2. Udzielenie i zakres licencji
+1. Z chwilą uiszczenia opłaty licencyjnej i wydania pełnego klucza aktywacyjnego Licencjodawca udziela Licencjobiorcy niewyłącznej, nieprzenoszalnej i niezbywalnej licencji na korzystanie z Oprogramowania w ramach własnej działalności gospodarczej, statutowej lub edukacyjnej (w tym do obsługi konferencji, szkoleń, uroczystości i wydarzeń realizowanych przez Licencjobiorcę).
+2. Pełna licencja jest udzielana na czas nieokreślony (chyba że indywidualne zamówienie lub faktura stanowią inaczej) i obejmuje wersję Oprogramowania aktualną w dniu zakupu wraz z poprawkami błędów w ramach tej samej głównej wersji produktu.
+3. W przypadku uruchomienia bezpłatnej 24-godzinnej wersji testowej (Trial), Licencjodawca udziela Licencjobiorcy jednorazowej, czasowej licencji wyłącznie w celu przetestowania funkcjonalności Oprogramowania przed zakupem pełnej licencji. Wersja testowa wygasa automatycznie po upływie 24 godzin od pierwszego uruchomienia na danym urządzeniu i wymaga aktywnego połączenia z internetem podczas pracy.
+
+§ 3. Limit stanowisk i aktywacja sprzętowa
+1. Jeden pełny klucz licencyjny uprawnia do jednoczesnej aktywacji i używania Oprogramowania na maksymalnie 3 (trzech) komputerach / stanowiskach roboczych należących do Licencjobiorcy.
+2. Aktywacja pełnej licencji wymaga jednorazowego połączenia z serwerem aktywacji Licencjodawcy (api.halsoft.pl) w celu wygenerowania certyfikatu powiązanego z identyfikatorem sprzętowym danego komputera (HWID). Po aktywacji pełna wersja Oprogramowania działa w pełni w trybie offline.
+3. Licencjobiorca może samodzielnie zwolnić przypisane stanowisko z poziomu aplikacji (przy aktywnym połączeniu z internetem) w celu przeniesienia licencji na inny komputer w ramach przysługującego limitu 3 urządzeń.
+
+§ 4. Ograniczenia licencyjne
+Licencjobiorca nie jest uprawniony do:
+a) udostępniania, odsprzedaży, wynajmu, dzierżawy, użyczania ani sublicencjonowania klucza licencyjnego lub Oprogramowania podmiotom trzecim;
+b) dekompilacji, deasemblacji, inżynierii wstecznej (reverse engineering) oraz modyfikowania plików wykonywalnych Oprogramowania;
+c) obchodzenia, usuwania lub fałszowania mechanizmów weryfikacji licencji, podpisów kryptograficznych, ograniczeń wersji testowej lub limitu stanowisk;
+d) usuwania informacji o prawach autorskich oraz nazwie Licencjobiorcy wyświetlanych w interfejsie Oprogramowania.
+
+§ 5. Wymagania techniczne i komponenty zewnętrzne
+1. Prawidłowe działanie Oprogramowania wymaga systemu Windows 10 lub Windows 11 (64-bit) oraz środowiska Microsoft Edge WebView2.
+2. Obsługa plików prezentacji PowerPoint (.ppt, .pptx) realizowana jest za pośrednictwem interfejsu COM zainstalowanego lokalnie pakietu Microsoft PowerPoint, który nie wchodzi w skład Oprogramowania i wymaga odrębnej licencji firmy Microsoft.
+3. Oprogramowanie wykorzystuje komponenty Open Source podmiotów trzecich, których wykaz i warunki licencyjne zawarte są w pliku THIRD-PARTY-NOTICES.TXT dołączonym do Oprogramowania. Komponenty te podlegają własnym warunkom licencyjnym, które nie ograniczają uprawnień przyznanych użytkownikowi na mocy tych licencji.
+
+§ 6. Wyłączenie odpowiedzialności i realizacja wydarzeń na żywo
+1. Oprogramowanie dostarczane jest w stanie „takim, jakim jest” (AS-IS). Licencjodawca dokłada należytej staranności w celu zapewnienia jego stabilności, jednak nie gwarantuje nieprzerwanego i bezbłędnego działania w każdej konfiguracji sprzętowej i sieciowej.
+2. Z uwagi na specyfikę obsługi wydarzeń na żywo (konferencji, gal, sesji), Licencjobiorca zobowiązany jest do przeprowadzenia próby technicznej wszystkich plików multimedialnych na docelowym sprzęcie i sieci przed rozpoczęciem wydarzenia. Wykorzystywanie 24-godzinnej wersji testowej do obsługi komercyjnych wydarzeń na żywo odbywa się wyłącznie na własne ryzyko Licencjobiorcy.
+3. W najszerszym zakresie dopuszczalnym przez obowiązujące prawo polskie Licencjodawca nie ponosi odpowiedzialności za szkody pośrednie, utracone korzyści, utratę danych ani zakłócenia w przebiegu wydarzenia wynikające z awarii sprzętu komputerowego, systemu operacyjnego Windows, pakietu Microsoft PowerPoint, infrastruktury sieciowej LAN/Wi-Fi, projektorów lub błędów obsługi.
+4. Ewentualna odpowiedzialność odszkodowawcza Licencjodawcy z dowolnego tytułu ogranicza się wyłącznie do kwoty opłaty licencyjnej faktycznie uiszczonej przez Licencjobiorcę za dany klucz licencyjny (a w przypadku bezpłatnej wersji testowej jest całkowicie wyłączona).
+
+§ 7. Postanowienia końcowe
+1. W przypadku rażącego naruszenia postanowień niniejszej Umowy (w szczególności udostępnienia klucza osobom trzecim lub próby złamania zabezpieczeń), Licencjodawca ma prawo zablokować klucz licencyjny ze skutkiem natychmiastowym.
+2. W sprawach nieuregulowanych niniejszą Umową zastosowanie mają przepisy prawa polskiego, w szczególności ustawy o prawie autorskim i prawach pokrewnych oraz Kodeksu cywilnego.
