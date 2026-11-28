@@ -90,6 +90,6 @@
 ---
 
 ## Legal & Third-Party Notices / Informacje prawne
-* End User License Agreement (Polish): [`EULA-PL.txt`](./EULA-PL.TXT)
-* End User License Agreement (English): [`EULA-ENG.txt`](./EULA-ENG.TXT)
-* Open-Source Third-Party Notices: [`THIRD-PARTY-NOTICES.txt`](./THIRD-PARTY-NOTICES.TXT)
+* End User License Agreement (Polish): [`EULA-PL.TXT`](./EULA-PL.TXT)
+* End User License Agreement (English): [`EULA-ENG.TXT`](./EULA-ENG.TXT)
+* Open-Source Third-Party Notices: [`THIRD-PARTY-NOTICES.TXT`](./THIRD-PARTY-NOTICES.TXT)
